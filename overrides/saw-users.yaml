@@ -1,1 +1,31 @@
-users: []
+users:
+- name: perf007
+  profiles:
+  - data-science
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+- name: perf008
+  profiles:
+  - data-science
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+- name: perf009
+  profiles:
+  - data-science
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+- name: perf010
+  profiles:
+  - data-science
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+- name: perf011
+  profiles:
+  - data-science
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
