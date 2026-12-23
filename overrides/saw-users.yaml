@@ -1,23 +1,106 @@
-# Add real account names here after creating them with keycloak-add-users.
-# Each entry creates saw-<name>. Demo entries are in saw-users-demo.yaml.
-#
-# For Container or Kata, create the Keycloak user, write the profile's
-# credentials under secret/data/hub/saw-alice in Vault, and add one entry.
-# To remove it, delete the entry and let Argo prune its Applications and
-# namespace. Vault entries configured outside the portal are operator-managed.
-#   - name: alice
-#     profiles: [data-science]
-#     webSearch: {enabled: false}
-#     values:
-#       deployment: {mode: container}
-#     pruneOnRemove: true
-#
-users: []
-
-# Opt in only for users of a configured custom-inference endpoint. Match
-# the host of deploymentProfiles.custom-inference (overrides/governance-profiles.yaml).
-# defaults:
-#   openshellSaw:
-#     egress:
-#       extraAllow:
-#         - api.inference.example.com
+users:
+- name: perf012
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf013
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf014
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf015
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf016
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
