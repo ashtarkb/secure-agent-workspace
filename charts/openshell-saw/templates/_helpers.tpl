@@ -390,6 +390,8 @@ allow_driver_config = true
 https_proxy = {{ printf "http://%s-credential-proxy.%s.svc.cluster.local:3128" (include "openshell-sandbox.fullname" .) .Release.Namespace | quote }}
 proxy_ca_bundle = "/home/cloud-user/.config/openshell/credential-proxy-ca.pem"
 proxy_connect_by_hostname = true
+# The replay Service is keyless HTTP. The credential proxy accepts only CONNECT on 443.
+no_proxy = "saw-inference-simulator.saw-inference-sim.svc.cluster.local:8080"
 {{- end }}
 
 {{- if eq $engine "apf" }}
