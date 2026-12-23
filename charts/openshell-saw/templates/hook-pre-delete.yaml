@@ -62,6 +62,8 @@ metadata:
     {{- include "openshell-sandbox.labels" . | nindent 4 }}
     openshell.pattern/role: cleanup
   annotations:
+    # Assign a UID from this namespace even when pipelines-scc is available.
+    openshift.io/required-scc: restricted-v2
     helm.sh/hook: pre-delete
     helm.sh/hook-weight: "5"
     helm.sh/hook-delete-policy: before-hook-creation,hook-succeeded
