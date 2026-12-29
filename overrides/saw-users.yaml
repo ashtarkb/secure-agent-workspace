@@ -1,1 +1,22 @@
-users: []
+users:
+- name: perf012
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
