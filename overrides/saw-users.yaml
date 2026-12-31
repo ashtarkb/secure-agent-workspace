@@ -1,1 +1,631 @@
-users: []
+users:
+- name: perf012
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf013
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf014
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf015
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf016
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf017
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf018
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf019
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf020
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf021
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf022
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf023
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf024
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf025
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf026
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf027
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf028
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf029
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf030
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf031
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf032
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf033
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf034
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf035
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf036
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf037
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf038
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf039
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf040
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
+- name: perf041
+  profiles:
+  - custom-inference
+  pruneOnRemove: true
+  webSearch:
+    enabled: false
+  harnessEnabled: true
+  values:
+    networkPolicy:
+      enabled: true
+      extraEgress:
+      - to:
+        - namespaceSelector:
+            matchLabels:
+              kubernetes.io/metadata.name: saw-inference-sim
+          podSelector:
+            matchLabels:
+              app.kubernetes.io/name: saw-inference-simulator
+        ports:
+        - port: 8080
+          protocol: TCP
